@@ -1,0 +1,6 @@
+pyproject.toml
+src/voice_improv_battle.egg-info/PKG-INFO
+src/voice_improv_battle.egg-info/SOURCES.txt
+src/voice_improv_battle.egg-info/dependency_links.txt
+src/voice_improv_battle.egg-info/requires.txt
+src/voice_improv_battle.egg-info/top_level.txt
